@@ -1,7 +1,7 @@
 {
- "updated": "2026-11-30",
+ "updated": "2026-12-09 16:53 CST",
  "source": "bilibili wiki (auto)",
- "count": 168,
+ "count": 170,
  "sinners": [
   {
    "hans": "迪蒙",
@@ -1850,6 +1850,28 @@
    "cls": "启迪",
    "faction": "靡音",
    "role": ""
+  },
+  {
+   "hans": "叶文洁",
+   "hant": "—",
+   "ja": "—",
+   "en": "—",
+   "ko": "—",
+   "rarity": "S",
+   "cls": "异能",
+   "faction": "无界",
+   "role": "召唤物辅助"
+  },
+  {
+   "hans": "星渊·夏音",
+   "hant": "—",
+   "ja": "—",
+   "en": "—",
+   "ko": "—",
+   "rarity": "S",
+   "cls": "狂暴",
+   "faction": "暗潮",
+   "role": "暴击增幅"
   }
  ]
 }
